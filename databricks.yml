@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/databricks/cli/main/bundle/schema/jsonschema.json
+bundle:
+  name: lakehouse-sismico
+
+include:
+  - resources/*.yml
+
+sync:
+  exclude:
+    - /Queries/
+
+targets:
+  dev:
+    mode: development
+    default: true
